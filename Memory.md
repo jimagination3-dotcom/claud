@@ -28,8 +28,8 @@ tags: [memory, core]
 
 ## よく使うツール
 - AIエージェント：Claude Code
-- 登録のみ（未活用）：X、LINE、Canva、Chatwork
-- その他：Googleドライブ、Zoom、Google Meet、Microsoft Teams
+- 使用中：X、LINE、Canva、Googleドライブ、Zoom、Google Meet、Microsoft Teams
+- 登録のみ（未活用）：Chatwork
 
 ## 目標
 - 短期（今クォーター）：受注（案件の獲得）
